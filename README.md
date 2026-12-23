@@ -53,6 +53,8 @@ An HC-SR04 ultrasonic sensor provides obstacle detection capability, while the O
 ### Robot Overview
 
 ![Robot Overview](images/top.jpg)
+![Robot Overview](images/side.jpg)
+![Robot Overview](images/bottom.jpg)
 
 ### IR Sensor Array
 
